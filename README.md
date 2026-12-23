@@ -1,6 +1,6 @@
 # SAT Path
 
-A 23-week SAT study dashboard for a ninth grader working toward the June 5, 2027 SAT. It includes weekly checklists, an original eight-question warm-up quiz, a practice-score log, and a mistake log.
+A 23-week SAT study dashboard for a ninth grader working toward the June 5, 2027 SAT. It includes weekly checklists, a dedicated Reading and Writing study route, 12 original English and 4 Math warm-up questions, a practice-score log, and a mistake log.
 
 **Site:** https://atulwan80.github.io/sat-path-2027/
 
